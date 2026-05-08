@@ -1,0 +1,50 @@
+# Exercício Backend - PostgreSQL com Docker e Alembic
+
+## Tecnologias utilizadas
+
+- Python
+- PostgreSQL
+- Docker
+- SQLAlchemy
+- Alembic
+
+---
+
+## Estrutura do projeto
+
+```bash
+app/
+alembic/
+docker-compose.yml
+alembic.ini
+```
+
+---
+
+## Como executar
+
+### Subir PostgreSQL
+
+```bash
+docker compose up -d
+```
+
+### Executar aplicação
+
+```bash
+python app/main.py
+```
+
+---
+
+## Banco de dados
+
+- Banco: faculdade
+- Usuário: admin
+- Porta: 5432
+
+---
+
+## Objetivo
+
+Projeto desenvolvido para estudo de backend utilizando Docker, PostgreSQL, ORM SQLAlchemy e migrations com Alembic.

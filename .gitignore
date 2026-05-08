@@ -1,0 +1,18 @@
+# Ambiente virtual
+Lib/
+Include/
+Scripts/
+
+# Python
+__pycache__/
+*.pyc
+
+# Alembic
+alembic/versions/__pycache__/
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
